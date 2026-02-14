@@ -1,4 +1,5 @@
 Zepto Sales Data Analysis using SQL
+
 📌 Project Overview
 
 This project focuses on analyzing Zepto’s product-level sales dataset using SQL to extract meaningful business insights.
